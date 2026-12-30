@@ -1,0 +1,19 @@
+[project]
+name = "jlens-exploration"
+version = "0.1.0"
+requires-python = ">=3.11"
+dependencies = [
+    "einops>=0.8.2",
+    "huggingface-hub>=2.8.0",
+    "matplotlib>=3.11.2",
+    "mlx>=0.33.0",
+    "mlx-lm>=0.32.2",
+    "python-dotenv>=1.2.4",
+    "torch>=2.16.0",
+    "transformer-lens>=4.5.0",
+]
+
+[dependency-groups]
+dev = [
+    "ipykernel>=7.4.0",
+]
